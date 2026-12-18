@@ -2,7 +2,9 @@
 # - OpenOCD
 # - RISC-V_Embedded_GCC
 # - RISC-V_Embedded_GCC12
-{mrs_toolchain_dir ? "RISC-V_Embedded_GCC"}: {
+{
+  mrs_toolchain_dir ? "RISC-V_Embedded_GCC",
+}: {
   lib,
   stdenv,
   fetchurl,
